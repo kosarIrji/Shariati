@@ -1,17 +1,18 @@
 import MapAnalysis from "./MapAnalysis";
-import NamaBarChart from "./NamaBarChatrSelector";
-import FloorChartSelector from "./FloorChartSelector";
-import GhedmatChartSelector from "./GhedmatChartSelector";
+
+import FloorChartSelector from "../components/charts/FloorChartSelector";
+import GhedmatChartSelector from "../components/charts/GhedmatChartSelector";
 /* eslint-disable no-unused-vars */
 import { motion } from "framer-motion";
-import { Button } from "./Button";
+import { Button } from "./ui/Button";
 import { useState } from "react";
+import { FaCity, FaChartBar, FaLightbulb } from "react-icons/fa";
 
 function PhysicalAnalysis() {
-  const [selectedComponent, setSelectedComponent] = useState("nama");
+  const [selectedComponent, setSelectedComponent] = useState("ghemat");
   const [chartType, setChartType] = useState("bar");
   return (
-    <section className="w-full ">
+    <section className="w-full  ">
       <motion.div
         className=" "
         initial={{ opacity: 0, y: 50 }}
@@ -19,41 +20,77 @@ function PhysicalAnalysis() {
         transition={{ duration: 0.8, ease: "easeOut" }}
         viewport={{ once: true }}
       >
-        <div className="col-span-1 bg-[#FFF6EB] rounded-3xl shadow-lg px-4 sm:px-6 md:px-6 py-12 border border-gray-200 md:col-span-1 text-gray-700 h-full">
-          <h3 className="sm:text-3xl  text-3xl  font-modam font-extrabold text-center mb-4  md:text-lg text-[#8F5100] leading-snug ">
-            تحلیل کالبدی محله بلوار
-          </h3>
-          <p className=" md:leading-loose md:pr-6 pr-2 mt-10 md:mt-5  text-sm sm:text-xs  lg:text-base md:text-base ">
-            محله بلوار در یک مرحله گذار کالبدی قرار دارد؛ جایی که یک بافت قدیمی
-            کم ‌تراکم در کنار ساختاری در حال نوسازی قرار گرفته است. در این محله
-            بیشترین فراوانی ساخت وساز مربوط به ساختمان های یک و دو طبقه است که
-            به صورت متوازن در سراسر محله پراکنده شده اند. ساختمان های بلند مرتبه
-            عمدتا در حاشیه خیابان های فلسطین و استقلال ساخته شده اند که میزان
-            تراکم بالا در حاشیه معابر پر تردد را نشان می دهد.
-            <br /> براساس داده های موجود، محله بلوار دارای بافتی قدیمی و در برخی
-            نقاط تازه ساخت است. وجود 160 قطعه بالای 40 سال به همراه 4 قطعه زمین
-            بایر نشان از ظرفیت این محله برای مشارکت در ساخت و بازسازی است. وجود
-            73 قطعه حدودا 5 سال ساخت، نشان دهنده میزان بالای تحرک سرمایه گذاری و
-            رشد ساخت و ساز در سال های اخیر است که این روند مثبت در محله بلوار به
-            بازسازی چهره شهری کمک می کند.‌ همچنین وجود ۱۰ پروژه در حال ساخت
-            بیانگر آغاز یک چرخه نوسازی و رشد سرمایه گذاری کالبدی با مشارکت بخش
-            خصوصی است.{" "}
-          </p>
+        <div className="col-span-1 lg:grid grid-cols-6 lg:gap-4 md:col-span-1 h-full ">
+          <div className="border col-span-4 bg-white/50 backdrop-blur-md rounded-2xl shadow-lg pb-6 sm:px-4 md:px-4 p-5 mt-3 ">
+            <h3 className="text-3xl  w-full flex flex-row-reverse items-center text-right justify-end gap-2 font-modam font-extrabold text-[var(--text)] mb-4 leading-snug">
+              محله شریعتی؛ گذر از فرسودگی در دل یک بافت تاریخی زنده
+              <span className="">
+                {" "}
+                <FaCity size={28} />
+              </span>
+            </h3>
+            <div className=" md:leading-loose  whitespace-pre-line lg:leading-loose   text-justify text-base ">
+              <p className="font-modam text-base md:leading-loose lg:leading-loos text-gray-800 ">
+                محله شریعتی{" "}
+                <strong className="text-red-900">
+                  با ساختاری متراکم و بافتی تاریخ
+                </strong>{" "}
+                (در عین حال فرسوده) یکی از قدیمی ترین محلات شهر بجنورد به شمار
+                می‌رود. کالبد محله عمدتاً شامل قطعات تک‌ واحدی، ویلایی با نمای
+                سنگی یا بدون نماست که نوعی ناهماهنگی بصری و فقدان هویت معماری
+                یکپارچه در سطح محله ایجاد کرده است.
+              </p>
+            </div>
+            {/* باکس ۲: واقعیت آماری */}
+            <div className="bg-white/40 border-r-4 border-[var(--sidebar)] shadow-md mb-2 mt-2 p-2">
+              <p className="font-modam text-base md:leading-loose lg:leading-loose text-gray-800   ">
+                <span className="font-bold flex gap-1 text-base text-[var(--sidebar)]">
+                  <FaChartBar size={22} className="text-[var(--sidebar)]" />
+                  واقعیت آماری:
+                </span>
+                بر اساس آمار موجود، بیش از <strong>۵۰٪</strong> قطعات مسکونی
+                محله شریعتی شمالی
+                <strong>
+                  بالای ۳۰ سال قدمت دارند که عمدتاً در بخش شمالی واقع شده‌اند؛
+                  از
+                </strong>
+                جمله 689 قطعه ۳۰ تا ۵۰ ساله، ۱۵۰ قطعه غیرقابل سکونت و ۶۱ زمین
+                بایر. همچنین حدود ۳۰٪ از قطعات <strong>بین ۱۵ تا ۳۰ سال</strong>{" "}
+                عمر دارند و بیشتر در{" "}
+                <strong className="text-yellow-800"> بخش جنوبی</strong>، نزدیک
+                چهارراه امیریه قرار گرفته ‌اند. این آمار بیانگر فرسودگی بالای
+                کالبدی و ضرورت مداخلات نوسازی در محله است.
+              </p>
+            </div>
+           
+             
+
+            <p className="font-modam text-base md:leading-loose lg:leading-loose text-gray-800 ">
+              با این حال با وجود ۲۹ پروژه در حال احداث، پویایی نسبی در حوزه ساخت
+              ‌و ساز نیز قابل مشاهده است. ساخت و سازهای دهه اخیر عمدتاً شامل بنا
+              هایی سه تا چهار طبقه ‌اند که آغاز <strong >دوره ‌ای از گذار</strong> تدریجی از بافت
+              سنتی به سوی معماری نوین را نشان می‌دهد. با این حال، روند نوسازی
+              همچنان بسیار کند پیش می‌رود، به طوری که کمتر از ۵ درصد از نوسازی‌
+              ها به ‌صورت فعال در جریان است. این موضوع لزوم تدوین برنامه‌ های
+              هدفمند برای تحریک فرایند نوسازی و بازآفرینی را در این محله دوچندان
+              می‌کند.
+            </p>
+          </div>
+
           <motion.div
-            className="flex- flex-col  gap-5   "
+            className="flex- flex-col gap-3 border col-span-2  bg-white/50 backdrop-blur-md rounded-2xl shadow-lg mt-3  sm:px-4 md:px-4 "
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.4 }}
             viewport={{ once: true }}
           >
             {/* دکمه‌ها و سلکت نوع نمودار */}
-            <div className="flex flex-row justify-between gap-4 lg:max-w-[660px] mx-auto  px-4 sm:px-6 md:px-10 mt-10">
+            <div className="flex flex-row justify-between gap-2 lg:max-w-[660px] mx-auto  px-4 sm:px-6 md:px-10 mt-5">
               {/* دکمه‌ها - در یک طرف */}
-              <div className="flex flex-wrap gap-3 w-full ">
+              <div className="flex gap-1 w-full ">
                 {[
-                  { label: "نما", value: "nama" },
-                  { label: "طبقات", value: "tabaghat" },
                   { label: "قدمت", value: "ghemat" },
+                  { label: "طبقات", value: "tabaghat" },
                 ].map((btn) => (
                   <Button
                     key={btn.value}
@@ -61,7 +98,7 @@ function PhysicalAnalysis() {
                     variant={
                       selectedComponent === btn.value ? "default" : "outline"
                     }
-                    className="w-28 text-sm sm:text-base"
+                    className="w-30 text-sm sm:text-base"
                   >
                     {btn.label}
                   </Button>
@@ -73,7 +110,7 @@ function PhysicalAnalysis() {
                 <select
                   value={chartType}
                   onChange={(e) => setChartType(e.target.value)}
-                  className=" h-10 px-3 py-1 rounded-xl   self-end text-sm sm:text-base font-medium text-white bg-amber-600 hover:bg-amber-700 transition"
+                  className=" h-10 px-1 py-1 rounded-xl   self-end text-sm sm:text-base font-medium text-white bg-[var(--text)] hover:bg-[var(--sidebar)] transition"
                 >
                   <option value="bar">نمودار میله‌ای</option>
                   <option value="line">نمودار خطی</option>
@@ -83,13 +120,11 @@ function PhysicalAnalysis() {
             </div>
 
             {/* نمایش نمودار انتخاب‌شده */}
-            <div className="w-full lg:max-w-[600px] mx-auto mt-8">
+            <div className="w-full lg:max-w-[600px] mx-auto ">
               {selectedComponent === "tabaghat" && (
                 <FloorChartSelector chartType={chartType} />
               )}
-              {selectedComponent === "nama" && (
-                <NamaBarChart chartType={chartType} />
-              )}
+
               {selectedComponent === "ghemat" && (
                 <GhedmatChartSelector chartType={chartType} />
               )}
@@ -98,7 +133,7 @@ function PhysicalAnalysis() {
         </div>
 
         <motion.div
-          className="col-span-1 md:col-span-2 shadow-md mt-5"
+          className="col-span-1 md:col-span-2 shadow-md mt-3"
           initial={{ opacity: 0, scale: 0.9 }}
           whileInView={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.8, delay: 0.2 }}
