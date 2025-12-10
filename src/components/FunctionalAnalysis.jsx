@@ -29,11 +29,11 @@ export default function FunctionalAnalysis() {
           اصلی، به ‌ویژه در محورهای پرتردد، باعث شکل‌گیری یک ساختار
           <strong className="to-blue-900"> اقتصادی- خدماتی</strong> پویا در سطح
           محله شده است. افزون بر آن، استقرار نهاد های کلیدی نظیر اداره آموزش و
-          پرورش و شهرداری منطقه یک و بیمارستان امام رضا ، کارکرد های{" "}
+          پرورش ، شهرداری منطقه یک و بیمارستان امام رضا ، کارکرد های{" "}
           <strong className="ring-offset-gray-800">اداری و درمانی</strong> مهمی
           به محله افزوده و نقش آن را در ساختار عملکردی شهر تقویت کرده است. این
           سطح از تنوع و تراکم کاربری‌ ها، دسترسی بالای ساکنان و شهروندان به
-          خدمات مختلف شهری را به‌ دنبال دارد و موجب ارتقاء{" "}
+          خدمات مختلف شهری را به‌ دنبال دارد و موجب ارتقاء ارزش ملک{" "}
           <strong className="text-green-800"></strong>، به ‌ویژه در کاربری ‌های
           تجاری، نسبت به سایر محلات مجاور شده است.
         </p>
@@ -43,9 +43,9 @@ export default function FunctionalAnalysis() {
             {/* <FaLightbulb size={22} className="text-blue-600" /> */}
             <span className="font-bold text-base">🔍 نکته مهم:</span>
           </h4>
-          <p className="font-modam text-[15px] leading-loose text-gray-800  ">
+          <p className="font-modam text-[15px] md:leading-loose lg:leading-loose text-gray-800  ">
             قرار گرفتن در جوار بازار قدیمی <strong className="text-green-800">سبزه‌ میدان</strong> و پیوستگی با <strong className="text-orange-800"> بافت تاریخی شهر</strong>   شهر، یکی از مهم‌ترین ویژگی ‌های عملکردی این محدوده به ‌شمار می‌رود؛
-            که این محله را به یکی از فعال‌ترین و کارآمدترین نقاط شهری بجنورد
+            که این محله را به یکی از <strong>فعال‌ترین و کارآمدترین</strong> نقاط شهری بجنورد
             تبدیل کرده است.
           </p>
         </div>

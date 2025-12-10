@@ -18,7 +18,7 @@ function Location() {
         src={
           windowHeight < 500
             ? "./images/location-sm.png"
-            : "./images/location.jpg"
+            : "./images/location.png"
         }
         loading="lazy"
         alt="محله  شریعتی در سال ۲۰۲۵"
@@ -43,7 +43,7 @@ function Location() {
           </h3>
           <p className="md:leading-loose lg:leading-loose font-modam  text-justify text-base  ">
             محله شریعتی شمالی در بخش مرکزی شهر قرار دارد. با خیابان های اصلی چون
-            شریعتی شهدا، میدان شهید و چهارراه امیریه پیوند دارد. مجاورت با محلاتی
+             شهدا، میدان شهید و چهارراه امیریه پیوند دارد. مجاورت با محلاتی
             مانند ارتش و دوچنار و قرارگیری در مسیر های پرتردد، موقعیتی استراتژیک
             برای توسعه کاربری های تجاری و خدماتی ایجاد کرده است.
           </p>

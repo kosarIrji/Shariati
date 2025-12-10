@@ -13,7 +13,7 @@ import Details from "../components/config/details.json";
 
 function History() {
   const images = [
-    { year: "1335", src: "./images/2000.png" },
+    { year: "1380", src: "./images/2000.png" },
     { year: "1404", src: "./images/2025.png" },
   ];
 
@@ -64,7 +64,7 @@ function History() {
               src={images[0].src}
               loading="lazy"
               alt={`محله شریعتی در سال ${images[0].year}`}
-              className="rounded-xl shadow-md w-[170px] lg:max-w-[250px] object-cover"
+              className="rounded-xl shadow-md h-[170px] w-[170px] lg:max-w-[150px] object-cover"
             />
             <p className="text-center mt-3 text-orange-900 text-base leading-relaxed">
               محله شریعتی - سال {images[0].year}
@@ -102,7 +102,7 @@ function History() {
               src={images[1].src}
               loading="lazy"
               alt={`محله شریعتی در سال ${images[1].year}`}
-              className="rounded-xl shadow-md w-[170px] lg:max-w-[250px] object-cover"
+              className="rounded-xl shadow-md h-[170px] w-[170px] lg:max-w-[150px] object-cover"
             />
             <p className="text-center mt-3 text-orange-900 text-base leading-relaxed">
               محله شریعتی - سال {images[1].year}

@@ -15,6 +15,12 @@ import SideBar from "./components/SideBar";
 import Priorities from "./components/Priorities";
 import Location from "./components/location";
 import Comments from "./components/comments";
+import Footer from "./components/Footer"
+import Header from "./components/Header"
+import MobailMenu from "./components/MobailMenu"
+
+
+
 function App() {
   return (
     <div className="relative font-modam  text-base  text-gray-800 font-medium">
@@ -27,6 +33,12 @@ function App() {
         {" "}
         {/* حاشیه راست برای نوبار */}
         <Container>
+           <div className="px-0 flex justify-center">
+            <SideBar />
+          <Header />
+          <MobailMenu/>
+      
+          </div>
           <div id="identify">
             <Identify />
           </div>
@@ -61,6 +73,7 @@ function App() {
             <ImageGallery />
           </div> */}
         </Container>
+        <Footer/>
       </div>
     </div>
   );

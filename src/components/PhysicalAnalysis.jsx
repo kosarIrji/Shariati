@@ -33,7 +33,7 @@ function PhysicalAnalysis() {
               <p className="font-modam text-base md:leading-loose lg:leading-loos text-gray-800 ">
                 محله شریعتی{" "}
                 <strong className="text-red-900">
-                  با ساختاری متراکم و بافتی تاریخ
+                  با ساختاری متراکم و بافتی تاریخی
                 </strong>{" "}
                 (در عین حال فرسوده) یکی از قدیمی ترین محلات شهر بجنورد به شمار
                 می‌رود. کالبد محله عمدتاً شامل قطعات تک‌ واحدی، ویلایی با نمای
@@ -43,17 +43,16 @@ function PhysicalAnalysis() {
             </div>
             {/* باکس ۲: واقعیت آماری */}
             <div className="bg-white/40 border-r-4 border-[var(--sidebar)] shadow-md mb-2 mt-2 p-2">
-              <p className="font-modam text-base md:leading-loose lg:leading-loose text-gray-800   ">
+              <p className="font-modam text-base md:leading-loose lg:leading-loose text-gray-800  text-justify  ">
                 <span className="font-bold flex gap-1 text-base text-[var(--sidebar)]">
                   <FaChartBar size={22} className="text-[var(--sidebar)]" />
                   واقعیت آماری:
                 </span>
                 بر اساس آمار موجود، بیش از <strong>۵۰٪</strong> قطعات مسکونی
-                محله شریعتی شمالی
-                <strong>
+                محله شریعتی شمالی  <strong>
                   بالای ۳۰ سال قدمت دارند که عمدتاً در بخش شمالی واقع شده‌اند؛
                   از
-                </strong>
+                </strong>                                                                                                                                                    
                 جمله 689 قطعه ۳۰ تا ۵۰ ساله، ۱۵۰ قطعه غیرقابل سکونت و ۶۱ زمین
                 بایر. همچنین حدود ۳۰٪ از قطعات <strong>بین ۱۵ تا ۳۰ سال</strong>{" "}
                 عمر دارند و بیشتر در{" "}
@@ -62,18 +61,16 @@ function PhysicalAnalysis() {
                 کالبدی و ضرورت مداخلات نوسازی در محله است.
               </p>
             </div>
-           
-             
 
-            <p className="font-modam text-base md:leading-loose lg:leading-loose text-gray-800 ">
+            <p className="font-modam text-base md:leading-loose lg:leading-loose text-gray-800  text-justify ">
               با این حال با وجود ۲۹ پروژه در حال احداث، پویایی نسبی در حوزه ساخت
               ‌و ساز نیز قابل مشاهده است. ساخت و سازهای دهه اخیر عمدتاً شامل بنا
-              هایی سه تا چهار طبقه ‌اند که آغاز <strong >دوره ‌ای از گذار</strong> تدریجی از بافت
-              سنتی به سوی معماری نوین را نشان می‌دهد. با این حال، روند نوسازی
-              همچنان بسیار کند پیش می‌رود، به طوری که کمتر از ۵ درصد از نوسازی‌
-              ها به ‌صورت فعال در جریان است. این موضوع لزوم تدوین برنامه‌ های
-              هدفمند برای تحریک فرایند نوسازی و بازآفرینی را در این محله دوچندان
-              می‌کند.
+              هایی سه تا چهار طبقه ‌اند که آغاز{" "}
+              <strong>دوره ‌ای از گذار</strong> تدریجی از بافت سنتی به سوی
+              معماری نوین را نشان می‌دهد. با این حال، <strong>روند نوسازی همچنان بسیار
+              کند</strong> پیش می‌رود، به طوری که کمتر از ۵ درصد از نوسازی‌ ها به ‌صورت
+              فعال در جریان است. این موضوع لزوم تدوین برنامه‌ های هدفمند برای
+              تحریک فرایند نوسازی و بازآفرینی را در این محله دوچندان می‌کند.
             </p>
           </div>
 

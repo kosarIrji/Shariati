@@ -27,7 +27,7 @@ export default function Priorities() {
         >
           <h2 className="text-lg font-bold mb-2 text-white">
             {" "}
-            کم ‌ریسک و سودآور
+             ‌ریسک سرمایه گذاری
           </h2>
           <p className="text-white text-center md:mt-5 text-base">
           با توجه به روند نوسازی فعال، سرمایه‌گذاری در ساخت ‌و ساز و پروژه ‌های نیمه‌کاره <strong>ریسک پایینی</strong> دارد.
@@ -40,6 +40,14 @@ export default function Priorities() {
           </h2>
           <p className="text-gray-800 text-center md:mt-5 text-base">
           به ‌دلیل قرارگیری در قلب بازار اصلی شهر، خرید و فروش ملک‌ تجاری در این محله پرتقاضا و پربازده است.
+          </p>
+        </div>
+        {/* Box 3 */}
+        <div className="rounded-xl shadow p-4 flex flex-col items-center justify-between w-full max-w-xs h-[190px] bg-gradient-to-t from-green-400 via-green-300 to-green-500">
+          <h2 className="text-lg font-bold mb-2 text-gray-900">
+          	خرید زمین های خام          </h2>
+          <p className="text-gray-800 text-center md:mt-5 text-base">
+        خرید زمین خام مناسب <strong>سرمایه‌گذاران بلند مدت با ریسک متوسط </strong>است.
           </p>
         </div>
        
