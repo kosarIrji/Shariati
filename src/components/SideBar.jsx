@@ -16,7 +16,7 @@ import {
 } from "lucide-react";
 
 const menuItems = [
-  { id: "home", label: "خانه", icon: <Home size={18} />, external: true },
+  { id: "home", label: "انتخاب محله", icon: <Home size={18} />, external: true },
   { id: "identify", label: "شناسنامه", icon: <Info size={18} /> },
   { id: "location", label: "موقعیت", icon: <LocateIcon size={18} /> },
   { id: "history", label: "تاریخچه", icon: <BookOpen size={18} /> },
@@ -188,7 +188,7 @@ export default function Sidebar() {
               <li key={item.id}>
                 {item.external ? (
                   <a
-                    href="https://hominex.ir"
+                    href="https://hominow.ir/mahallat"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex flex-row-reverse items-center justify-end gap-2 text-white hover:text-green-800 hover:bg-white/10 rounded-md px-3 py-2 transition-all"
@@ -235,7 +235,7 @@ export default function Sidebar() {
                   <li key={item.id}>
                     {item.external ? (
                       <a
-                        href="https://hominex.ir"
+                        href="https://hominow.ir/mahallat/"
                         target="_blank"
                         rel="noopener noreferrer"
                         onClick={() => setOpen(false)}

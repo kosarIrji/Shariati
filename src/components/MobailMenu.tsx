@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { User, House, Plus, Headphone } from "./ui/icons";
 
+
 const MobileMenu = () => {
   const [userMenu, setUserMenu] = useState(false);
   const closeUserMenu = () => setUserMenu(false);
@@ -19,7 +20,7 @@ const MobileMenu = () => {
       className: "ml-10",
     },
     {
-      label: " مشاوره خرید",
+      label: " مشاوره ",
       href: "https://hominex.ir/consultation",
       Icon: Headphone,
       className: "mr-5",
@@ -42,14 +43,14 @@ const MobileMenu = () => {
         <div className="relative h-16 w-16 rounded-full bg-gradient-to-br from-cyan-500 to-emerald-600 flex items-center justify-center shadow-[0_8px_25px_rgba(0,255,200,0.3)] border-2 border-white/30 backdrop-blur-xl transition-all duration-300 hover:scale-110 hover:shadow-[0_12px_35px_rgba(0,255,200,0.4)] overflow-hidden">
           {/* دایره رنگی پشت لوگو */}
           <div className="absolute inset-0 bg-gradient-to-br from-cyan-500 to-emerald-600"></div>
-          
+
           {/* افکت دایره‌ای */}
           <div className="absolute inset-0 rounded-full animate-pulse bg-cyan-500/20 blur-md"></div>
-          
+
           {/* لوگوی سفید */}
           <div className="relative z-10 w-10 h-10 flex items-center justify-center">
-            <img 
-              src="/logos/logoWhite.png" 
+            <img
+              src={`${import.meta.env.BASE_URL}logos/logoWhite.png`}
               alt="هومینکس"
               width={40}
               height={40}
@@ -75,7 +76,9 @@ const MobileMenu = () => {
             rel={href?.startsWith("http") ? "noopener noreferrer" : ""}
           >
             {iconElement}
-            <span className="text-xs text-gray-300 hover:text-cyan-400">{label}</span>
+            <span className="text-xs text-gray-300 hover:text-cyan-400">
+              {label}
+            </span>
           </a>
         );
       })}

@@ -4,7 +4,7 @@ export const routes = [
     route: "https://hominex.ir/estates/",
   },
   {
-    title: "مشاوره خرید",
+    title: "مشاوره ",
     route: "https://hominex.ir/consultation",
   },
   {
@@ -14,7 +14,7 @@ export const routes = [
  
   {
     title: "هومینکس مگ",
-    route: "https://hominow.ir/mag/",
+    route: "https://hominex.ir/mag/",
   },
  
 ];
